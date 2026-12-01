@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/0112-path-sum) |
+| [0113-path-sum-ii](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/0113-path-sum-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
 ## Breadth-First Search
@@ -56,8 +57,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/0112-path-sum) |
+| [0113-path-sum-ii](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/0113-path-sum-ii) |
 ## Binary Tree
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/0112-path-sum) |
+| [0113-path-sum-ii](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/0113-path-sum-ii) |
+## Backtracking
+|  |
+| ------- |
+| [0113-path-sum-ii](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/0113-path-sum-ii) |
 <!---LeetCode Topics End-->
