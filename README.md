@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/1202-smallest-string-with-swaps) |
+| [1267-count-servers-that-communicate](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/1267-count-servers-that-communicate) |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
 | [2076-process-restricted-friend-requests](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/2076-process-restricted-friend-requests) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/1202-smallest-string-with-swaps) |
+| [1267-count-servers-that-communicate](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/1267-count-servers-that-communicate) |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 ## Hash Table
@@ -48,12 +50,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0129-sum-root-to-leaf-numbers](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/0988-smallest-string-starting-from-leaf) |
 | [1202-smallest-string-with-swaps](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/1202-smallest-string-with-swaps) |
+| [1267-count-servers-that-communicate](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/1267-count-servers-that-communicate) |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/0112-path-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/1202-smallest-string-with-swaps) |
+| [1267-count-servers-that-communicate](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/1267-count-servers-that-communicate) |
 ## Sorting
 |  |
 | ------- |
@@ -78,4 +82,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0113-path-sum-ii](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/0113-path-sum-ii) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/0988-smallest-string-starting-from-leaf) |
+## Matrix
+|  |
+| ------- |
+| [1267-count-servers-that-communicate](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/1267-count-servers-that-communicate) |
+## Counting
+|  |
+| ------- |
+| [1267-count-servers-that-communicate](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/1267-count-servers-that-communicate) |
 <!---LeetCode Topics End-->
