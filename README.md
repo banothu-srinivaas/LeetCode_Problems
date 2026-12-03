@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/0005-longest-palindromic-substring) |
+| [2540-minimum-common-value](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/2540-minimum-common-value) |
 ## String
 |  |
 | ------- |
@@ -37,11 +38,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/1267-count-servers-that-communicate) |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
+| [2540-minimum-common-value](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/2540-minimum-common-value) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 ## Hash Table
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/1202-smallest-string-with-swaps) |
+| [2540-minimum-common-value](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/2540-minimum-common-value) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -90,4 +93,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/1267-count-servers-that-communicate) |
+## Binary Search
+|  |
+| ------- |
+| [2540-minimum-common-value](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/2540-minimum-common-value) |
 <!---LeetCode Topics End-->
