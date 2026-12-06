@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/0005-longest-palindromic-substring) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/0988-smallest-string-starting-from-leaf) |
 | [1202-smallest-string-with-swaps](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/1202-smallest-string-with-swaps) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -97,4 +98,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2540-minimum-common-value](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/2540-minimum-common-value) |
+## Stack
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Simulation
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/banothu-srinivaas/LeetCode_Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
